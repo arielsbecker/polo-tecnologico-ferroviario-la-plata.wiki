@@ -8,6 +8,12 @@ El proyecto en sí está almacenado utilizando el formato fodt (flat open docume
 
 Podés clonar el proyecto o descargarlo en formato ZIP. En el primer caso también podés colaborar, creando modificaciones para luego solicitar un [pull request](https://help.github.com/articles/using-pull-requests).
 
+### Versiones
+
+Este proyecto tiene [dos ramas, o branches](https://github.com/arielsbecker/polo-tecnologico-ferroviario-la-plata/branches): master y developing. La primera contiene la última versión **revisada**. La otra, la última versión **en desarrollo**.
+
+También en un futuro existirán versiones numeradas.
+
 ### Descarga del proyecto en ZIP
 
 A la derecha y abajo de la [página principal del proyecto](https://github.com/arielsbecker/polo-tecnologico-ferroviario-la-plata) existe un botón para descargar los contenidos en formato ZIP. También se puede hacer lo mismo [haciendo clic aquí](https://github.com/arielsbecker/polo-tecnologico-ferroviario-la-plata/archive/master.zip).
